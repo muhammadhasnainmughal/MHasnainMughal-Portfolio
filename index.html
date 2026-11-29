@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#f3f0e8" />
+    <!-- The site has its own dark theme, so phones should not auto-darken it -->
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Apply the saved / system theme before first paint (no white flash at night)
+      (function () {
+        try {
+          var t = localStorage.getItem("hm-theme");
+          if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          if (t === "dark") {
+            document.documentElement.classList.add("dark");
+            document.querySelector('meta[name="theme-color"]').setAttribute("content", "#13141b");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>M. Hasnain Mughal — Software Engineer & Founder</title>
+    <meta name="description" content="Portfolio of M. Hasnain Mughal — CS undergraduate (BSCS '27) at Sukkur IBA University, Founder & CEO @ HM Developers, and full-stack ERP & applied AI builder." />
+    <meta name="author" content="M. Hasnain Mughal" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Gochi+Hand&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mhasnainmughal.netlify.app/" />
+    <link rel="canonical" href="https://mhasnainmughal.netlify.app/" />
+    <meta property="og:title" content="M. Hasnain Mughal — Software Engineer & Founder" />
+    <meta property="og:description" content="CS undergraduate (BSCS '27) at Sukkur IBA University, Founder & CEO @ HM Developers, building enterprise ERPs, full-stack systems, and applied AI." />
+    <meta property="og:image" content="https://mhasnainmughal.netlify.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="M. Hasnain Mughal — Software Engineer & Founder, notebook-style portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://mhasnainmughal.netlify.app/og-image.png" />
+    <meta name="twitter:title" content="M. Hasnain Mughal — Software Engineer & Founder" />
+    <meta name="twitter:description" content="CS undergraduate (BSCS '27) at Sukkur IBA University, Founder & CEO @ HM Developers, building enterprise ERPs, full-stack systems, and applied AI." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
