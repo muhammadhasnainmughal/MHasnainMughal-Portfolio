@@ -7,7 +7,7 @@ import casualImg from "@/assets/hasnain-casual.png";
 // 1. Go to https://formspree.io → Sign up free
 // 2. Click "New Form" → enter muhammadhasnain.bscsf23@iba-suk.edu.pk
 // 3. Copy the form ID from the URL (e.g. "xabc1234") and paste below
-const FORM_ID: string = "YOUR_FORM_ID"; // ← replace with your Formspree ID when ready
+const FORM_ID: string = "xoedzovz"; // ← replace with your Formspree ID when ready
 
 const socialLinks = [
   { icon: "fa-brands fa-github", label: "GitHub", url: `https://github.com/${GITHUB_USER}`, bg: "var(--lilac)" },
